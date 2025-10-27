@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Commits today","message":"24","color":"green"}
+{"schemaVersion":1,"label":"Commits today","message":"5","color":"green"}
